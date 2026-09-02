@@ -21,6 +21,12 @@ const userRoutes = require('./modules/users/user.routes');
 const recordRoutes = require('./modules/records/record.routes');
 const dashboardRoutes = require('./modules/dashboard/dashboard.routes');
 
+const cors = require('cors');
+app.use(cors({
+  origin: 'http://localhost:5173', 
+  credentials: true,
+}));
+
 app.use(express.json());
 
 app.use('/api/auth', authRoutes);

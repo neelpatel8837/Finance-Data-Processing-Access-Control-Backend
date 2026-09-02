@@ -28,7 +28,7 @@ describe('Auth APIs', () => {
 
   it('should reject wrong password', async () => {
     const res = await request(app).post('/api/auth/login').send({
-      email: 'neel@example.com',
+      email: 'john@example.com',
       password: 'wrongpassword',
     });
     expect(res.statusCode).toBe(401);
